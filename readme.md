@@ -1,4 +1,4 @@
-# M-16-POINTERS-IN-C
+# Module-15-Pointer
 
 ## Pointer variables
 - we n we declare a variable it takes 4 byte in the memory in the stack and or the variable a address is given by the compiler by checking where is a space available in the memory. 
